@@ -1,0 +1,6 @@
+{
+  "name": "KrisisPR Hub — Prototipe Pengelolaan Krisis Media Sosial",
+  "description": "Prototipe aplikasi manajemen krisis humas media sosial, wireframe low-fidelity, dan panduan siklus iteratif berbasis flowchart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
